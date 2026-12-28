@@ -14,12 +14,15 @@ Các chức năng dự kiến:
 
 ## 2. Xây dựng prompt
 
-Sử dụng ChatGPT để xây dựng và hoàn thiện prompt mô tả ý tưởng, giao diện và các chức năng của ứng dụng.
+Sử dụng Claude để xây dựng và hoàn thiện prompt mô tả ý tưởng, giao diện và các chức năng của ứng dụng.
 
 Yêu cầu giao diện hiện đại, thân thiện với sinh viên, sử dụng màu xanh lá nhạt và trắng.
 
-![Xây dựng ý tưởng và prompt](images/01-y-tuong-prompt.png)
-
+![Xác định ý tưởng và yêu cầu ứng dụng](images/01-y-tuong-prompt.png)
+![Xác định quy trình triển khai dự án](images/02-y-tuong-prompt.png)
+![Xây dựng danh sách chức năng ứng dụng](images/03-y-tuong-prompt.png)
+![Hoàn thiện prompt kỹ thuật](images/04-y-tuong-prompt.png)
+![Hoàn thiện yêu cầu dữ liệu và giao diện](images/05-y-tuong-prompt.png)
 ## 3. Sinh mã nguồn bằng Google AI Studio
 
 Sử dụng Google AI Studio để tạo mã nguồn ứng dụng Android dựa trên prompt đã hoàn thiện.
@@ -33,15 +36,15 @@ Công nghệ sử dụng:
 
 Sau khi sinh mã nguồn, tiến hành kiểm tra và hoàn thiện các thành phần của dự án.
 
-![Google AI Studio sinh mã nguồn](images/02-aistudio-sinh-code.png)
-
+![Tạo ứng dụng và xem trước giao diện](images/01-aistudio-sinh-code.png)
+![Sinh mã nguồn và README.md](images/02-aistudio-sinh-code.png)
 ## 4. Đưa mã nguồn lên GitHub
 
 Tạo repository Public với tên `so-chi-tieu-sinh-vien`.
 
 Tiến hành tải mã nguồn dự án lên GitHub thông qua giao diện web. Kiểm tra cấu trúc thư mục và các tệp cấu hình sau khi tải lên.
 
-![Đưa mã nguồn lên GitHub](images/03-push-github.png)
+![Đưa mã nguồn lên GitHub](images/01-push-github.png)
 
 Repository: https://github.com/k235480106004-ai/so-chi-tieu-sinh-vien
 
