@@ -68,7 +68,7 @@ app/src/main/java/com/example/
 
 ## Ảnh chụp màn hình (`screenshots/`)
 
-Thư mục `screenshots/` đã được tạo sẵn để lưu ảnh chụp màn hình thực tế khi chạy trên thiết bị/máy ảo Android (môi trường build cloud hiện không có máy ảo để xuất ảnh trực tiếp). Xem hướng dẫn đặt tên ảnh tại [`screenshots/README.md`](screenshots/README.md).
+Ảnh chụp ứng dụng nằm trong thư mục images/, xem minh họa tại nhatky.md.
 
 ## Hướng dẫn build APK
 
