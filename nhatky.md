@@ -23,9 +23,6 @@ Các chức năng dự kiến:
 
 Sử dụng Claude để xây dựng và hoàn thiện prompt mô tả ý tưởng, giao diện và các chức năng của ứng dụng.
 
-Đưa ý tưởng và các yêu cầu vào một công cụ AI (ChatGPT, Claude, Gemini…).
-Mô tả rõ yêu cầu về giao diện, luật chơi hoặc chức năng, và các yêu cầu khác.
-Trao đổi qua lại để tinh chỉnh, cho đến khi có một prompt hoàn chỉnh dùng cho Google AI Studio.
 
 ![Xác định ý tưởng và yêu cầu ứng dụng](images/01-y-tuong-prompt.png)
 ![Xác định quy trình triển khai dự án](images/02-y-tuong-prompt.png)
