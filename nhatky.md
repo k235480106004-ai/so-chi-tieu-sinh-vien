@@ -1,8 +1,12 @@
 # NHẬT KÝ XÂY DỰNG ỨNG DỤNG SỔ CHI TIÊU SINH VIÊN
 **Đề tài:** Sổ chi tiêu sinh viên
+
 **Họ và tên:** Vũ Thế Anh
+
 **Mã sinh viên:** K235480106004
+
 **Lớp:** K59.KTP.K01
+
 ## 1. Ý tưởng ban đầu
 
 Xây dựng ứng dụng Android có tên **Sổ chi tiêu sinh viên**, hỗ trợ sinh viên quản lý thu nhập, theo dõi chi tiêu và kiểm soát ngân sách cá nhân.
