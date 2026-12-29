@@ -1,7 +1,10 @@
 # Sổ Chi Tiêu Sinh Viên
 ## Tác giả
 - Họ tên: Vu The Anh
+  
 - MSSV: K235480106004
+
+-Lớp: K59.KTP.K01
 Ứng dụng Android giúp sinh viên quản lý thu chi hằng ngày, theo dõi ngân sách tháng và trực quan hóa thói quen chi tiêu bằng biểu đồ — hoạt động **hoàn toàn offline**, không cần kết nối mạng hay API key.
 
 ## Chức năng chính
