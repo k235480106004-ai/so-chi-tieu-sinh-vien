@@ -22,12 +22,15 @@ Các chức năng dự kiến:
 ## 2. Xây dựng prompt
 
 Sử dụng Claude để xây dựng và hoàn thiện prompt mô tả ý tưởng, giao diện và các chức năng của ứng dụng.
-### Prompt cuối cùng dùng trong AI Studio
+
 
 
 ![Xác định ý tưởng và yêu cầu ứng dụng](images/01-y-tuong-prompt.png)
 ![Xác định quy trình triển khai dự án](images/02-y-tuong-prompt.png)
 ![Xây dựng danh sách chức năng ứng dụng](images/03-y-tuong-prompt.png)
+
+### Prompt cuối cùng dùng trong AI Studio
+
 ![Hoàn thiện prompt kỹ thuật](images/04-y-tuong-prompt.png)
 ![Hoàn thiện yêu cầu dữ liệu và giao diện](images/05-y-tuong-prompt.png)
 ## 3. Sinh mã nguồn bằng Google AI Studio
