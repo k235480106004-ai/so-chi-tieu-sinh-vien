@@ -1,5 +1,5 @@
 # NHẬT KÝ XÂY DỰNG ỨNG DỤNG SỔ CHI TIÊU SINH VIÊN
-**Đề tài:** Sổ chi tiêu sinh viên
+**Ý tưởng:** Sổ chi tiêu sinh viên
 
 **Họ và tên:** Vũ Thế Anh
 
